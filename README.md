@@ -33,7 +33,7 @@ A multi-step form wizard for citizens to apply for **financial assistance** with
 
 1. cd server
 2. npm install
-3. edit server/.env file and add your Open AI API Key
+3. Edit server/.env file and add your Open AI API Key
    ➡️ OPENAI_API_KEY=sk-xxxxxxxxxxxxxxxxxxxx
 4. npm start
    ➡️ Server will run at: http://localhost:4000
@@ -50,12 +50,5 @@ A multi-step form wizard for citizens to apply for **financial assistance** with
 1. Open the frontend in your browser: http://localhost:5173
 2. Fill out the multi-step form.
 3. On Step 3, click Help Me Write → backend calls OpenAI and shows a suggested text.
-4. On final step, click Submit → form data is posted to the backend.
+4. On the final step, click Submit → form data is posted to the backend.
 
-⚠️ Note
-
-## My OpenAI API key is currently quota exceeded, so I was unable to test against the live OpenAI API. Please test with your own API key.
-
-## I successfully integrated and tested the app using Ollama (Mistral model) locally, and the AI assistance feature works as expected.
-
-## You can easily switch between OpenAI, Ollama, and Mock mode in the backend (index.js) by uncommenting the relevant configuration.
